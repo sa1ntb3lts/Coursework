@@ -4,3 +4,6 @@
 [submodule "3rd-semester/data-base-1/proyecto-clinica"]
 	path = 3rd-semester/data-base-1/proyecto-clinica
 	url = https://github.com/sa1ntb3lts/proyecto-clinica.git
+[submodule "3rd-semester/systems-development-3/contador-palabras"]
+	path = 3rd-semester/systems-development-3/contador-palabras
+	url = https://github.com/sa1ntb3lts/contador-palabras.git
