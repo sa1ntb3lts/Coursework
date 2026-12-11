@@ -16,3 +16,6 @@
 [submodule "3rd-semester/systems-development-3/liga-mx-xml"]
 	path = 3rd-semester/systems-development-3/liga-mx-xml
 	url = https://github.com/sa1ntb3lts/liga-mx-xml.git
+[submodule "3rd-semester/systems-development-3/arraylist-vs-linkedlist"]
+	path = 3rd-semester/systems-development-3/arraylist-vs-linkedlist
+	url = https://github.com/sa1ntb3lts/arraylist-vs-linkedlist.git
